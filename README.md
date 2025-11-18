@@ -3,6 +3,7 @@
 
 [![Laravel](https://img.shields.io/badge/Laravel-12-red)](https://laravel.com/)  
 [![PHP](https://img.shields.io/badge/PHP-8.3-blue)](https://www.php.net/)  
+[![Bootstrap](https://img.shields.io/badge/Bootstrap–5-purple)](https://getbootstrap.com/)
 [![MySQL](https://img.shields.io/badge/MySQL-8.0-lightgrey)](https://www.mysql.com/)  
 
 This repository contains the complete source code for the tutorial:  
